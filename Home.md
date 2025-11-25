@@ -46,6 +46,7 @@ W – Official Artist Wiki
  Apple Music Artist Profile: https://music.apple.com/us/artist/w/1817402108
 
  Official YouTube Channel: http://www.youtube.com/@woubleu
+
  Facebook Groups: WIP & OhmyGod
  Brand Affiliation: OMG (Oh My God What a Cheap Products)
  Artist Identity (Brand DNA)
